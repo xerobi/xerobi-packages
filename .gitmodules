@@ -1,0 +1,9 @@
+[submodule "idgen"]
+	path = idgen
+	url = https://github.com/xerobi/idgen.git
+[submodule "idgen-go"]
+	path = idgen-go
+	url = https://github.com/xerobi/idgen-go.git
+[submodule "qrbar"]
+	path = qrbar
+	url = https://github.com/xerobi/qrbar.git
